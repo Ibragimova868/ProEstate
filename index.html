@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProEstate — Bino & Uy Dizayni, Sotib olish va Sotish</title>
+  <meta name="description" content="ProEstate — professional bino va uy dizayni, sotib olish/sotish va marketing xizmatlari. Portfel, ko‘rsatmalar, va kontaktlar." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#home">ProEstate</a>
+      </div>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#home">Bosh sahifa</a></li>
+          <li><a href="#services">Xizmatlar</a></li>
+          <li><a href="#listings">Obyektlar</a></li>
+          <li><a href="#projects">Loyihalar</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button id="menuToggle" class="menu-toggle" aria-label="Menyu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Professional bino va uy dizayni<br><span class="accent">Sotib oling, soting, marketing qiling</span></h1>
+        <p>Arxitektura, interyer dizayn, savdo strategiyasi va raqamli marketingni birlashtirib, sizga natija beramiz.</p>
+        <div class="hero-cta">
+          <a href="#listings" class="btn">Obyektlarni ko‘rish</a>
+          <a href="#contact" class="btn btn-outline">Bepul maslahat olish</a>
+        </div>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1d3f05f6b6f2f8bc3f3d0433b69b9c0a" alt="Modern building design"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2 class="section-title">Bizning xizmatlar</h2>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3>Arxitektura & Dizayn</h3>
+          <p>Konseptsiyadan to yakuniy loyihagacha — zamonaviy va funksional dizaynlar.</p>
+        </article>
+        <article class="service-card">
+          <h3>Sotib olish & Sotish</h3>
+          <p>Obyektlar ro‘yxati, baholash, va yuridik yordami bilan tez va ishonchli savdo.</p>
+        </article>
+        <article class="service-card">
+          <h3>Marketing & Brending</h3>
+          <p>Raqamli marketing, kontent yaratish va reklama kampaniyalari — ko‘proq mijozlar.</p>
+        </article>
+        <article class="service-card">
+          <h3>3D Vizualizatsiya</h3>
+          <p>Realistik renderlar, VR taqdimotlar va interaktiv taqdimotlar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTINGS (With filters) -->
+  <section id="listings" class="section listings">
+    <div class="container">
+      <div class="listings-header">
+        <h2 class="section-title">Yangi obyektlar</h2>
+        <div class="filters">
+          <select id="typeFilter" aria-label="Turi">
+            <option value="all">Barchasi</option>
+            <option value="apartment">Kvartira</option>
+            <option value="house">Uy</option>
+            <option value="commercial">Tijorat</option>
+          </select>
+          <select id="priceFilter" aria-label="Narx">
+            <option value="any">Narx (barchasi)</option>
+            <option value="0-50000">0 - 50,000</option>
+            <option value="50000-150000">50,000 - 150,000</option>
+            <option value="150000-9999999">150,000 +</option>
+          </select>
+          <input id="searchInput" type="search" placeholder="Kalit so'z bo'yicha qidirish..." aria-label="Qidiruv">
+        </div>
+      </div>
+
+      <div id="propertiesGrid" class="grid properties-grid">
+        <!-- Property card 1 -->
+        <article class="property-card" data-type="apartment" data-price="75000" data-title="Zamonaviy 2 xonali kvartira">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1200&auto=format&fit=crop" alt="Apartment interior">
+          <div class="card-body">
+            <h3>Zamonaviy 2 xonali kvartira</h3>
+            <p class="muted">Toshkent shahri — 75,000$</p>
+            <p>2 xona, 1 hammom — markaziy joy, metro yaqinida.</p>
+            <div class="card-actions">
+              <button class="btn small" data-action="view">Batafsil</button>
+              <button class="btn small btn-outline" data-action="contact">Bog'lanish</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Property card 2 -->
+        <article class="property-card" data-type="house" data-price="180000" data-title="Hashamatli shahar uyi">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1200&auto=format&fit=crop" alt="House exterior">
+          <div class="card-body">
+            <h3>Hashamatli shahar uyi</h3>
+            <p class="muted">Sergeli — 180,000$</p>
+            <p>4 xona, bog', garaj, yangi qurilgan.</p>
+            <div class="card-actions">
+              <button class="btn small" data-action="view">Batafsil</button>
+              <button class="btn small btn-outline" data-action="contact">Bog'lanish</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Property card 3 -->
+        <article class="property-card" data-type="commercial" data-price="250000" data-title="Ofis binosi - tijorat">
+          <img src="./Без названия (2).jpg" alt="Commercial building">
+          <div class="card-body">
+            <h3>Ofis binosi - tijorat</h3>
+            <p class="muted">Shayxontohur — 250,000$</p>
+            <p>5 qavat, biznes markazi, yirik trafik.</p>
+            <div class="card-actions">
+              <button class="btn small" data-action="view">Batafsil</button>
+              <button class="btn small btn-outline" data-action="contact">Bog'lanish</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Property card 4 -->
+        <article class="property-card" data-type="apartment" data-price="45000" data-title="Chiroyli studiya">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=1200&auto=format&fit=crop" alt="Studio apartment">
+          <div class="card-body">
+            <h3>Chiroyli studiya</h3>
+            <p class="muted">Yangihayot — 45,000$</p>
+            <p>1 xona, kichik balkoni, yaxshi ta'mirlash.</p>
+            <div class="card-actions">
+              <button class="btn small" data-action="view">Batafsil</button>
+              <button class="btn small btn-outline" data-action="contact">Bog'lanish</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Qo'shimcha kartalar — kerak bo'lsa ko‘paytiriladi -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS / PORTFOLIO -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section-title">So‘nggi loyihalar</h2>
+      <div class="projects-grid">
+        <figure class="project-item">
+          <img src="./Без названия (1).jpg" alt="Project 1">
+          <figcaption><strong>Modern Villa</strong><span> — Interyer + 3D</span></figcaption>
+        </figure>
+        <figure class="project-item">
+          <img src="./Без названия.jpg" alt="Project 2">
+          <figcaption><strong>Ofis Rebranding</strong><span> — Marketing kampaniya</span></figcaption>
+        </figure>
+        <figure class="project-item">
+          <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=1200&auto=format&fit=crop" alt="Project 3">
+          <figcaption><strong>Apartament kompleks</strong><span> — Arxitektura loyiha</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <h2 class="section-title">Kontakt</h2>
+        <p>Biz bilan bog‘lanish uchun formadan foydalaning yoki to‘g‘ridan-to‘g‘ri telefon/email orqali murojaat qiling.</p>
+        <ul class="contact-list">
+          <li><strong>Telefon:</strong> +998 90 123 45 67</li>
+          <li><strong>Email:</strong> info@proestate.uz</li>
+          <li><strong>Manzil:</strong> Toshkent, O'zbekiston</li>
+        </ul>
+      </div>
+
+      <form id="contactForm" class="contact-form" aria-label="Kontakt formasi">
+        <label>
+          <span>Ismingiz</span>
+          <input type="text" name="name" required placeholder="Ismingiz">
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required placeholder="Email">
+        </label>
+        <label>
+          <span>Xabar</span>
+          <textarea name="message" rows="5" required placeholder="Xabaringizni yozing"></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn">Yuborish</button>
+          <button type="reset" class="btn btn-outline">Tozalash</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> ProEstate. Barcha huquqlar himoyalangan.</p>
+      <ul class="social">
+        <li><a href="#" aria-label="Instagram">IG</a></li>
+        <li><a href="#" aria-label="Facebook">FB</a></li>
+        <li><a href="#" aria-label="LinkedIn">IN</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
